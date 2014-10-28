@@ -27,9 +27,9 @@ void main(string[] args) {
 private void read(IPlc s7) {
    // read from address db22.0 6 bytes.
    s7.readBytes(DB, 0, 6);
-   writeln("mode db22.0: ", s7.get16);
-   writeln("number db22.2: ", s7.get16);
-   writeln("trigger db22.4: ", s7.get16);
+   writeln("db22.0: ", s7.getS16);
+   writeln("db22.2: ", s7.getS16);
+   writeln("db22.4: ", s7.getS16);
    writeln();
 }
 ```
