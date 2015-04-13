@@ -1,4 +1,8 @@
 ## Introduction
+All the pre-compiled libraries are into `lib` directory. 
+In the following a tutorial to create these libraries from scratch.
+
+## Import library
 As described in [Stack Overflow: How does the Import Library work?](http://stackoverflow.com/questions/3573475/how-does-the-import-library-work-details#3573527)
 > Linking to a DLL file can occur implicitly compile at link time, or explicitly at run time. Either way, the DLL ends up loaded into the processes memory space, and all of its exported entry points are available to the application.
 ...
