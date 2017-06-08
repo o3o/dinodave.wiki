@@ -15,16 +15,15 @@ So we need an _import library_ for `libnodave.dll`;  it provides the stubs that 
 ## Create import library and compile
 As described in the excellent [Adam Ruppe book](https://www.packtpub.com/application-development/d-cookbook), the procedure is:
 
-* 1. Download libnodave from [here](http://sourceforge.net/projects/libnodave/)
-* 2. Create a `libnodave.lib` import library  from a `libnodave.dll`
+1. Download libnodave from [here](http://sourceforge.net/projects/libnodave/)
+2. Create a `libnodave.lib` import library  from a `libnodave.dll`:
 ```sh
 $implib /s libnodave.lib libnodave.dll
 ```
-* 3. Add `libnodave.lib` to dmd compiler
+3. Add `libnodave.lib` to dmd compiler:
 ```sh
 $ dmd  *.d libnodave.lib -ofmyprg.exe
 ```
-
 ## References
 * [LIBNODAVE, a free library to communicate to Siemens S7 PLCs](https://github.com/netdata/libnodave)
 * [implib tool](http://ftp.digitalmars.com/bup.zip)
